@@ -1,0 +1,15 @@
+segment,type,start,end,minutes,sensor
+test_pre,industrial_discharge,2021-10-28 03:01:00+00:00,2021-10-28 03:17:00+00:00,17,multiple
+test_pre,stuck_sensor_outage,2021-10-28 07:08:00+00:00,2021-10-28 07:33:00+00:00,26,multiple
+test_pre,heavy_rainfall,2021-10-28 08:21:00+00:00,2021-10-28 09:03:00+00:00,43,multiple
+test_pre,natural_flow_stop,2021-10-28 10:01:00+00:00,2021-10-28 10:24:00+00:00,24,multiple
+test_pre,natural_flow_stop,2021-10-28 12:13:00+00:00,2021-10-28 12:59:00+00:00,47,multiple
+test_pre,sensor_drift,2021-10-28 14:03:00+00:00,2021-10-28 15:05:00+00:00,63,Optode_Concentration
+test_pre,algal_bloom,2021-10-28 15:53:00+00:00,2021-10-28 16:39:00+00:00,47,multiple
+test_post,industrial_discharge,2021-10-30 08:12:00+00:00,2021-10-30 08:31:00+00:00,20,multiple
+test_post,natural_flow_stop,2021-10-30 10:04:00+00:00,2021-10-30 10:27:00+00:00,24,multiple
+test_post,sensor_drift,2021-10-30 12:28:00+00:00,2021-10-30 13:30:00+00:00,63,C3_Temperature
+test_post,stuck_sensor_outage,2021-10-30 15:03:00+00:00,2021-10-30 15:27:00+00:00,25,multiple
+test_post,algal_bloom,2021-10-30 17:50:00+00:00,2021-10-30 18:59:00+00:00,70,multiple
+test_post,heavy_rainfall,2021-10-30 19:37:00+00:00,2021-10-30 20:20:00+00:00,44,multiple
+test_post,natural_flow_stop,2021-10-30 22:09:00+00:00,2021-10-30 22:32:00+00:00,24,multiple

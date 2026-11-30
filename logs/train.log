@@ -1,0 +1,35 @@
+2026-11-30 20:17:45 | INFO    | train | Seed 42 | device cpu
+2026-11-30 20:17:45 | INFO    | water_quality_dt.data | Time range 2021-10-28 00:01:00+00:00 -> 2021-10-30 23:59:00+00:00 | missing minutes: 4
+2026-11-30 20:17:45 | INFO    | water_quality_dt.data | Missing values before: 36 | after: 0
+2026-11-30 20:17:45 | INFO    | water_quality_dt.labels | Natural anomalous minutes: 119 of 4319 (2.8%), 4 events
+2026-11-30 20:17:45 | INFO    | water_quality_dt.labels | Test minutes: 2159 | anomalous: 537 (24.9%) | natural: 119 | injected: 418
+2026-11-30 20:17:45 | INFO    | water_quality_dt.pipeline | Feature matrix: 4319 rows x 24 features | normal training minutes: 1671
+2026-11-30 20:17:45 | INFO    | train | Windows: train 1650 | val 450 | test 2099 | input (30, 8)
+2026-11-30 20:17:46 | INFO    | train | Isolation Forest trained on 1671 samples in 0.18s
+2026-11-30 20:17:46 | INFO    | train | LSTM parameters: 54568
+2026-11-30 20:17:47 | INFO    | water_quality_dt.models | Epoch   1 | train 0.09652 | val 0.10241 | lr 1.0e-03
+2026-11-30 20:17:47 | INFO    | water_quality_dt.models | Epoch   2 | train 0.09470 | val 0.10166 | lr 1.0e-03
+2026-11-30 20:17:47 | INFO    | water_quality_dt.models | Epoch   3 | train 0.09333 | val 0.09897 | lr 1.0e-03
+2026-11-30 20:17:48 | INFO    | water_quality_dt.models | Epoch   4 | train 0.08364 | val 0.08177 | lr 1.0e-03
+2026-11-30 20:17:48 | INFO    | water_quality_dt.models | Epoch   5 | train 0.07249 | val 0.08247 | lr 1.0e-03
+2026-11-30 20:17:48 | INFO    | water_quality_dt.models | Epoch   6 | train 0.07075 | val 0.08689 | lr 1.0e-03
+2026-11-30 20:17:49 | INFO    | water_quality_dt.models | Epoch   7 | train 0.06991 | val 0.08257 | lr 1.0e-03
+2026-11-30 20:17:49 | INFO    | water_quality_dt.models | Epoch   8 | train 0.06923 | val 0.07972 | lr 1.0e-03
+2026-11-30 20:17:49 | INFO    | water_quality_dt.models | Epoch   9 | train 0.06864 | val 0.08028 | lr 1.0e-03
+2026-11-30 20:17:50 | INFO    | water_quality_dt.models | Epoch  10 | train 0.06812 | val 0.08855 | lr 1.0e-03
+2026-11-30 20:17:50 | INFO    | water_quality_dt.models | Epoch  11 | train 0.06743 | val 0.08506 | lr 1.0e-03
+2026-11-30 20:17:50 | INFO    | water_quality_dt.models | Epoch  12 | train 0.06561 | val 0.07897 | lr 1.0e-03
+2026-11-30 20:17:51 | INFO    | water_quality_dt.models | Epoch  13 | train 0.06468 | val 0.08964 | lr 1.0e-03
+2026-11-30 20:17:51 | INFO    | water_quality_dt.models | Epoch  14 | train 0.06483 | val 0.08463 | lr 1.0e-03
+2026-11-30 20:17:51 | INFO    | water_quality_dt.models | Epoch  15 | train 0.06384 | val 0.08558 | lr 1.0e-03
+2026-11-30 20:17:51 | INFO    | water_quality_dt.models | Epoch  16 | train 0.06373 | val 0.09083 | lr 1.0e-03
+2026-11-30 20:17:52 | INFO    | water_quality_dt.models | Epoch  17 | train 0.06368 | val 0.08281 | lr 5.0e-04
+2026-11-30 20:17:52 | INFO    | water_quality_dt.models | Epoch  18 | train 0.06375 | val 0.08530 | lr 5.0e-04
+2026-11-30 20:17:52 | INFO    | water_quality_dt.models | Epoch  19 | train 0.06177 | val 0.08792 | lr 5.0e-04
+2026-11-30 20:17:53 | INFO    | water_quality_dt.models | Epoch  20 | train 0.06227 | val 0.08564 | lr 5.0e-04
+2026-11-30 20:17:53 | INFO    | water_quality_dt.models | Epoch  21 | train 0.06201 | val 0.08498 | lr 5.0e-04
+2026-11-30 20:17:53 | INFO    | water_quality_dt.models | Epoch  22 | train 0.06161 | val 0.08010 | lr 2.5e-04
+2026-11-30 20:17:53 | INFO    | water_quality_dt.models | Early stopping at epoch 22 (no improvement for 10 epochs)
+2026-11-30 20:17:53 | INFO    | water_quality_dt.models | Training time: 7.0s | best epoch: 12 | best val loss: 0.07897
+2026-11-30 20:17:53 | INFO    | train | Thresholds (99.5th pct of normal validation): IF 0.5391 | LSTM 5.7279
+2026-11-30 20:17:54 | INFO    | train | Done in 9.1s. Models in models

@@ -1,0 +1,150 @@
+{
+  "seed": 42,
+  "test_minutes": 2099,
+  "anomalous_minutes": 537,
+  "prevalence": 0.2558361124344926,
+  "natural_minutes": 119,
+  "injected_minutes": 418,
+  "thresholds": {
+    "tau_if": 0.5390684769888868,
+    "tau_lstm": 5.727913604974746
+  },
+  "distribution_shift": {
+    "if_raw_p995_val_normal": 0.5390684769888868,
+    "if_raw_p995_test_normal": 0.6988785948606716
+  },
+  "detection": {
+    "Threshold rules": {
+      "Precision": 0.9879518072289156,
+      "Recall": 0.1527001862197393,
+      "F1": 0.2645161290322581,
+      "AUC-PR": 0.3676303153639948,
+      "Event recall": 0.42857142857142855,
+      "Events detected": 6,
+      "Events": 14,
+      "Mean delay (min)": 6.833333333333333,
+      "False alarms / day": 0.9218950064020487
+    },
+    "Isolation Forest": {
+      "Precision": 0.5531135531135531,
+      "Recall": 0.5623836126629422,
+      "F1": 0.5577100646352724,
+      "AUC-PR": 0.612424339448698,
+      "Event recall": 0.8571428571428571,
+      "Events detected": 12,
+      "Events": 14,
+      "Mean delay (min)": 7.0,
+      "False alarms / day": 224.94238156209988
+    },
+    "LSTM forecaster": {
+      "Precision": 0.6219512195121951,
+      "Recall": 0.18994413407821228,
+      "F1": 0.29101283880171186,
+      "AUC-PR": 0.447219035403014,
+      "Event recall": 0.5714285714285714,
+      "Events detected": 8,
+      "Events": 14,
+      "Mean delay (min)": 2.25,
+      "False alarms / day": 57.157490396927024
+    },
+    "Hybrid (proposed)": {
+      "Precision": 0.5657051282051282,
+      "Recall": 0.6573556797020484,
+      "F1": 0.6080964685615848,
+      "AUC-PR": 0.6913618179182889,
+      "Event recall": 1.0,
+      "Events detected": 14,
+      "Events": 14,
+      "Mean delay (min)": 6.571428571428571,
+      "False alarms / day": 249.8335467349552
+    }
+  },
+  "alarm_levels": {
+    "Watch or higher": {
+      "Precision": 0.5657051282051282,
+      "Recall": 0.6573556797020484,
+      "F1": 0.6080964685615848,
+      "Event recall": 1.0,
+      "Events detected": 14,
+      "False alarms / day": 249.8335467349552
+    },
+    "Warning or higher": {
+      "Precision": 0.875,
+      "Recall": 0.24767225325884543,
+      "F1": 0.386066763425254,
+      "Event recall": 0.7142857142857143,
+      "Events detected": 10,
+      "False alarms / day": 17.516005121638926
+    },
+    "Critical only": {
+      "Precision": 0.9153846153846154,
+      "Recall": 0.22160148975791433,
+      "F1": 0.3568215892053973,
+      "Event recall": 0.6428571428571429,
+      "Events detected": 9,
+      "False alarms / day": 10.140845070422536
+    }
+  },
+  "by_event_type": {
+    "algal_bloom": {
+      "Threshold rules": 0.0,
+      "Isolation Forest": 1.0,
+      "LSTM forecaster": 0.0,
+      "Hybrid (proposed)": 1.0,
+      "n": 2
+    },
+    "heavy_rainfall": {
+      "Threshold rules": 0.5,
+      "Isolation Forest": 1.0,
+      "LSTM forecaster": 1.0,
+      "Hybrid (proposed)": 1.0,
+      "n": 2
+    },
+    "industrial_discharge": {
+      "Threshold rules": 0.0,
+      "Isolation Forest": 1.0,
+      "LSTM forecaster": 1.0,
+      "Hybrid (proposed)": 1.0,
+      "n": 2
+    },
+    "natural_flow_stop": {
+      "Threshold rules": 0.75,
+      "Isolation Forest": 1.0,
+      "LSTM forecaster": 1.0,
+      "Hybrid (proposed)": 1.0,
+      "n": 4
+    },
+    "sensor_drift": {
+      "Threshold rules": 0.0,
+      "Isolation Forest": 1.0,
+      "LSTM forecaster": 0.0,
+      "Hybrid (proposed)": 1.0,
+      "n": 2
+    },
+    "stuck_sensor_outage": {
+      "Threshold rules": 1.0,
+      "Isolation Forest": 0.0,
+      "LSTM forecaster": 0.0,
+      "Hybrid (proposed)": 1.0,
+      "n": 2
+    }
+  },
+  "by_source_f1": {
+    "Hybrid (proposed)": {
+      "Injected events": 0.5293489861259338,
+      "Natural events": 0.42424242424242425
+    },
+    "Isolation Forest": {
+      "Injected events": 0.462253193960511,
+      "Natural events": 0.44206008583690987
+    },
+    "LSTM forecaster": {
+      "Injected events": 0.205607476635514,
+      "Natural events": 0.41228070175438597
+    },
+    "Threshold rules": {
+      "Injected events": 0.22832980972515857,
+      "Natural events": 0.3783783783783784
+    }
+  }
+}

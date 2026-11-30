@@ -1,0 +1,51 @@
+{
+  "tau_if": 0.5390684769888868,
+  "tau_lstm": 5.727913604974746,
+  "residual_sd": [
+    0.07297427952289581,
+    0.8649219870567322,
+    0.26961785554885864,
+    0.5817573666572571,
+    0.2886870205402374,
+    0.05750594288110733,
+    0.030996479094028473,
+    0.024270756170153618
+  ],
+  "feats": [
+    "C3_Temperature",
+    "C3_Turbidity",
+    "Flow_Temperature",
+    "Optode_Concentration",
+    "Optode_Saturation",
+    "Optode_Temperature",
+    "SEB45_Conductivity",
+    "SEB45_Salinity"
+  ],
+  "feature_cols": [
+    "C3_Temperature_dev",
+    "C3_Temperature_d1",
+    "C3_Temperature_sd",
+    "C3_Turbidity_dev",
+    "C3_Turbidity_d1",
+    "C3_Turbidity_sd",
+    "Flow_Temperature_dev",
+    "Flow_Temperature_d1",
+    "Flow_Temperature_sd",
+    "Optode_Concentration_dev",
+    "Optode_Concentration_d1",
+    "Optode_Concentration_sd",
+    "Optode_Saturation_dev",
+    "Optode_Saturation_d1",
+    "Optode_Saturation_sd",
+    "Optode_Temperature_dev",
+    "Optode_Temperature_d1",
+    "Optode_Temperature_sd",
+    "SEB45_Conductivity_dev",
+    "SEB45_Conductivity_d1",
+    "SEB45_Conductivity_sd",
+    "SEB45_Salinity_dev",
+    "SEB45_Salinity_d1",
+    "SEB45_Salinity_sd"
+  ],
+  "percentile": 99.5
+}

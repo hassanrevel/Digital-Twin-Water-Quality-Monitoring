@@ -1,0 +1,24 @@
+2026-11-30 20:17:08 | INFO    | water_quality_dt.data | Verified Labeled_PreProcessed_Dataset.csv (md5 08dab1c8d09852d3cc1428257280bcb3)
+2026-11-30 20:17:08 | INFO    | water_quality_dt.data | Verified SEB45_Salinity_10-28_10-30.csv (md5 8e8bb37cf47c3c47182809e1492a9ac1)
+2026-11-30 20:17:08 | INFO    | data | Raw rows: 4315 | columns: 10
+2026-11-30 20:17:08 | INFO    | water_quality_dt.data | Time range 2021-10-28 00:01:00+00:00 -> 2021-10-30 23:59:00+00:00 | missing minutes: 4
+2026-11-30 20:17:08 | INFO    | water_quality_dt.data | Missing values before: 36 | after: 0
+2026-11-30 20:17:08 | INFO    | data | Natural events:
+                          start                       end  minutes
+event                                                             
+1     2021-10-28 10:01:00+00:00 2021-10-28 10:24:00+00:00       24
+2     2021-10-28 12:13:00+00:00 2021-10-28 12:59:00+00:00       47
+3     2021-10-30 10:04:00+00:00 2021-10-30 10:27:00+00:00       24
+4     2021-10-30 22:09:00+00:00 2021-10-30 22:32:00+00:00       24
+2026-11-30 20:17:08 | INFO    | data | Exploratory outlier scan (|robust z| > 8, not used as ground truth):
+SEB45_Salinity          66
+Optode_Concentration    43
+Flow_Flow               31
+SEB45_Conductivity      28
+C3_Turbidity            27
+Optode_Temperature      26
+Flow_Temperature        20
+Optode_Saturation       20
+C3_Temperature          19
+2026-11-30 20:17:08 | INFO    | data | Latitude span: 3.83 degrees
+2026-11-30 20:17:09 | INFO    | data | Wrote data/processed/clean_stream.csv and figures to reports/figures/eda

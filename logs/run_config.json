@@ -1,0 +1,145 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "counts": {
+    "natural_minutes": 119,
+    "natural_events": 4,
+    "fit_minutes": 1671,
+    "train_windows": 1650,
+    "val_windows": 450,
+    "test_windows": 2099,
+    "lstm_parameters": 54568
+  },
+  "isolation_forest_seconds": 0.1756751537322998,
+  "lstm": {
+    "best_epoch": 12,
+    "best_val_loss": 0.07896720618009567,
+    "stopped_epoch": 22,
+    "train_seconds": 7.0277791023254395
+  },
+  "total_seconds": 9.123157739639282,
+  "config": {
+    "BATCH_SIZE": 64,
+    "CALIB_PERCENTILE": 99.5,
+    "DROPOUT": 0.2,
+    "EPOCHS": 100,
+    "EVENT_GUARD_MIN": 30,
+    "EVENT_MAGNITUDE": [
+      3.0,
+      8.0
+    ],
+    "EVENT_MARGIN_MIN": 15,
+    "EVENT_TYPES": {
+      "heavy_rainfall": [
+        [
+          30,
+          50
+        ],
+        1
+      ],
+      "industrial_discharge": [
+        [
+          15,
+          25
+        ],
+        1
+      ],
+      "algal_bloom": [
+        [
+          40,
+          80
+        ],
+        1
+      ],
+      "sensor_drift": [
+        [
+          45,
+          90
+        ],
+        1
+      ],
+      "stuck_sensor_outage": [
+        [
+          15,
+          30
+        ],
+        1
+      ]
+    },
+    "FILE_MD5": {
+      "Labeled_PreProcessed_Dataset.csv": "08dab1c8d09852d3cc1428257280bcb3",
+      "SEB45_Salinity_10-28_10-30.csv": "8e8bb37cf47c3c47182809e1492a9ac1"
+    },
+    "FLOW_COL": "Flow_Flow",
+    "FLOW_STOP_LPM": 8.0,
+    "GEO_FILE": "SEB45_Salinity_10-28_10-30.csv",
+    "GRAD_CLIP": 1.0,
+    "HIDDEN": 64,
+    "HORIZON": 1,
+    "HUBER_DELTA": 1.0,
+    "IF_MAX_SAMPLES": 256,
+    "IF_N_ESTIMATORS": 300,
+    "LABEL_POST_MIN": 20,
+    "LABEL_PRE_MIN": 2,
+    "LAYERS": 2,
+    "LOOKBACK": 30,
+    "LR": 0.001,
+    "LR_FACTOR": 0.5,
+    "LR_PATIENCE": 4,
+    "MAIN_FILE": "Labeled_PreProcessed_Dataset.csv",
+    "MEDIAN_WIN": 60,
+    "PATIENCE": 10,
+    "SCORE_SMOOTH_MIN": 5,
+    "SEED": 42,
+    "SEGMENTS": {
+      "test_pre": [
+        "2021-10-28 00:00",
+        "2021-10-28 18:00"
+      ],
+      "train": [
+        "2021-10-28 18:00",
+        "2021-10-29 22:00"
+      ],
+      "val": [
+        "2021-10-29 22:00",
+        "2021-10-30 06:00"
+      ],
+      "test_post": [
+        "2021-10-30 06:00",
+        "2021-10-31 00:00"
+      ]
+    },
+    "STATUS": [
+      "Normal",
+      "Watch",
+      "Warning",
+      "Critical"
+    ],
+    "STD_WIN": 15,
+    "TEMPS": [
+      "C3_Temperature",
+      "Flow_Temperature",
+      "Optode_Temperature"
+    ],
+    "TEST_SEGMENTS": [
+      "test_pre",
+      "test_post"
+    ],
+    "WARMUP_MIN": 90,
+    "WEIGHT_DECAY": 0.0001,
+    "ZENODO_BASE": "https://zenodo.org/records/18177103/files/",
+    "ZENODO_DOI": "10.5281/zenodo.18177103",
+    "ZENODO_RECORD": "18177103"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "processor": "arm",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.2",
+    "mps_available": true
+  }
+}

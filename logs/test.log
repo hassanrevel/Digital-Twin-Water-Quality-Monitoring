@@ -1,0 +1,55 @@
+2026-11-30 20:17:57 | INFO    | water_quality_dt.data | Time range 2021-10-28 00:01:00+00:00 -> 2021-10-30 23:59:00+00:00 | missing minutes: 4
+2026-11-30 20:17:57 | INFO    | water_quality_dt.data | Missing values before: 36 | after: 0
+2026-11-30 20:17:57 | INFO    | water_quality_dt.labels | Natural anomalous minutes: 119 of 4319 (2.8%), 4 events
+2026-11-30 20:17:57 | INFO    | water_quality_dt.labels | Test minutes: 2159 | anomalous: 537 (24.9%) | natural: 119 | injected: 418
+2026-11-30 20:17:57 | INFO    | water_quality_dt.pipeline | Feature matrix: 4319 rows x 24 features | normal training minutes: 1671
+2026-11-30 20:17:57 | INFO    | test | Test minutes: 2099 | anomalous: 537 (25.6%) | random AUC-PR = 0.256
+2026-11-30 20:17:57 | INFO    | test | Detection on held-out test periods:
+                   Precision  Recall     F1  AUC-PR  Event recall  Events detected  Events  Mean delay (min)  False alarms / day
+Model                                                                                                                           
+Threshold rules        0.988   0.153  0.265   0.368         0.429                6      14             6.833               0.922
+Isolation Forest       0.553   0.562  0.558   0.612         0.857               12      14             7.000             224.942
+LSTM forecaster        0.622   0.190  0.291   0.447         0.571                8      14             2.250              57.157
+Hybrid (proposed)      0.566   0.657  0.608   0.691         1.000               14      14             6.571             249.834
+2026-11-30 20:17:57 | INFO    | test | Event-level recall by type:
+                      Threshold rules  Isolation Forest  LSTM forecaster  Hybrid (proposed)  n
+type                                                                                          
+algal_bloom                      0.00               1.0              0.0                1.0  2
+heavy_rainfall                   0.50               1.0              1.0                1.0  2
+industrial_discharge             0.00               1.0              1.0                1.0  2
+natural_flow_stop                0.75               1.0              1.0                1.0  4
+sensor_drift                     0.00               1.0              0.0                1.0  2
+stuck_sensor_outage              1.00               0.0              0.0                1.0  2
+2026-11-30 20:17:57 | INFO    | test | By ground-truth source:
+                        Precision                         Recall                             F1               
+Subset            Injected events Natural events Injected events Natural events Injected events Natural events
+Model                                                                                                         
+Hybrid (proposed)           0.478          0.279           0.593          0.882           0.529          0.424
+Isolation Forest            0.449          0.297           0.476          0.866           0.462          0.442
+LSTM forecaster             0.470          0.431           0.132          0.395           0.206          0.412
+Threshold rules             0.982          0.966           0.129          0.235           0.228          0.378
+2026-11-30 20:17:57 | INFO    | test | Alarm levels (hybrid):
+                   Precision  Recall     F1  Event recall  Events detected  False alarms / day
+Alarm at                                                                                      
+Watch or higher        0.566   0.657  0.608         1.000               14             249.834
+Warning or higher      0.875   0.248  0.386         0.714               10              17.516
+Critical only          0.915   0.222  0.357         0.643                9              10.141
+2026-11-30 20:17:57 | INFO    | test | Forecast accuracy on normal test minutes:
+                       RMSE    MAE  R2 (LSTM)  R2 (persistence)  RMSE (persistence)
+C3_Temperature        0.131  0.064      0.988             0.990               0.121
+C3_Turbidity          1.474  1.115     -0.070            -0.021               1.439
+Flow_Temperature      0.278  0.181      0.935             0.940               0.267
+Optode_Concentration  1.036  0.654      0.943             0.958               0.891
+Optode_Saturation     0.666  0.423      0.923             0.958               0.490
+Optode_Temperature    0.086  0.056      0.995             0.997               0.064
+SEB45_Conductivity    0.172  0.030      0.978             0.978               0.171
+SEB45_Salinity        0.030  0.023      0.999             1.000               0.015
+2026-11-30 20:17:57 | INFO    | test | Status vs truth:
+col_0     Anomaly  Normal
+row_0                    
+Normal        184    1291
+Watch         220     252
+Warning        14       8
+Critical      119      11
+2026-11-30 20:17:57 | INFO    | test | IF score 99.5th pct, normal minutes: val 0.539 | test 0.699
+2026-11-30 20:17:58 | INFO    | test | Metrics in reports/metrics | figures in reports/figures/evaluation

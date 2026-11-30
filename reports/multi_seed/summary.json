@@ -1,0 +1,46 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "hybrid_f1_higher_in_n_seeds": {
+    "Isolation Forest": 5,
+    "LSTM forecaster": 5,
+    "Threshold rules": 5
+  },
+  "f1_by_seed": {
+    "42": {
+      "Hybrid (proposed)": 0.6081,
+      "Isolation Forest": 0.5577,
+      "LSTM forecaster": 0.291,
+      "Threshold rules": 0.2645
+    },
+    "43": {
+      "Hybrid (proposed)": 0.6139,
+      "Isolation Forest": 0.5537,
+      "LSTM forecaster": 0.3591,
+      "Threshold rules": 0.3425
+    },
+    "44": {
+      "Hybrid (proposed)": 0.5563,
+      "Isolation Forest": 0.55,
+      "LSTM forecaster": 0.4558,
+      "Threshold rules": 0.2492
+    },
+    "45": {
+      "Hybrid (proposed)": 0.5366,
+      "Isolation Forest": 0.5018,
+      "LSTM forecaster": 0.3168,
+      "Threshold rules": 0.2894
+    },
+    "46": {
+      "Hybrid (proposed)": 0.5673,
+      "Isolation Forest": 0.5319,
+      "LSTM forecaster": 0.3094,
+      "Threshold rules": 0.2453
+    }
+  }
+}

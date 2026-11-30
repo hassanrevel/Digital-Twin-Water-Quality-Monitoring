@@ -1,0 +1,4 @@
+Alarm at,Precision,Recall,F1,Event recall,Events detected,False alarms / day
+Watch or higher,0.5657,0.6574,0.6081,1.0,14,249.8335
+Warning or higher,0.875,0.2477,0.3861,0.7143,10,17.516
+Critical only,0.9154,0.2216,0.3568,0.6429,9,10.1408

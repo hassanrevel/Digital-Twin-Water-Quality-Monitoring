@@ -1,0 +1,5 @@
+Model,Precision,Recall,F1,AUC-PR,Event recall,Events detected,Events,Mean delay (min),False alarms / day
+Threshold rules,0.988,0.1527,0.2645,0.3676,0.4286,6,14,6.8333,0.9219
+Isolation Forest,0.5531,0.5624,0.5577,0.6124,0.8571,12,14,7.0,224.9424
+LSTM forecaster,0.622,0.1899,0.291,0.4472,0.5714,8,14,2.25,57.1575
+Hybrid (proposed),0.5657,0.6574,0.6081,0.6914,1.0,14,14,6.5714,249.8335

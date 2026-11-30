@@ -1,0 +1,7 @@
+type,Threshold rules,Isolation Forest,LSTM forecaster,Hybrid (proposed),n
+algal_bloom,0.0,1.0,0.0,1.0,2
+heavy_rainfall,0.5,1.0,1.0,1.0,2
+industrial_discharge,0.0,1.0,1.0,1.0,2
+natural_flow_stop,0.75,1.0,1.0,1.0,4
+sensor_drift,0.0,1.0,0.0,1.0,2
+stuck_sensor_outage,1.0,0.0,0.0,1.0,2

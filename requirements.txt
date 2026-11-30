@@ -1,0 +1,10 @@
+# Pinned to reproduce the reported numbers exactly.
+# pandas and scikit-learn match the original Colab environment; newer versions run
+# fine but change the Isolation Forest results in the third decimal place.
+numpy==2.5.5
+pandas==2.2.3
+scikit-learn==1.6.1
+torch==2.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0

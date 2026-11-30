@@ -1,0 +1,9 @@
+,RMSE,MAE,R2 (LSTM),R2 (persistence),RMSE (persistence)
+C3_Temperature,0.1307,0.0641,0.9883,0.9901,0.1205
+C3_Turbidity,1.4736,1.1147,-0.0698,-0.0208,1.4394
+Flow_Temperature,0.2776,0.1814,0.9348,0.9395,0.2673
+Optode_Concentration,1.0363,0.6543,0.9431,0.9579,0.8909
+Optode_Saturation,0.6664,0.4229,0.923,0.9584,0.4897
+Optode_Temperature,0.086,0.0563,0.9949,0.9972,0.0639
+SEB45_Conductivity,0.1722,0.0301,0.9781,0.9785,0.1707
+SEB45_Salinity,0.0304,0.0228,0.9994,0.9999,0.0147
